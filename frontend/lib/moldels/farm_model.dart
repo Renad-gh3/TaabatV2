@@ -1,0 +1,42 @@
+class Farm {
+  final int farmId;
+  final String name;
+  final String location;
+  final List<String> fruits;
+  final bool isOpen;
+  final double? latitude;
+  final double? longitude;
+  final String? imageUrl;
+  final String? farmingType;
+  final int? foundedYear;
+
+  Farm({
+    required this.farmId,
+    required this.name,
+    required this.location,
+    required this.fruits,
+    required this.isOpen,
+    this.latitude,
+    this.longitude,
+    this.imageUrl,
+    this.farmingType,
+    this.foundedYear,
+  });
+
+  factory Farm.fromJson(Map<String, dynamic> json) {
+    return Farm(
+      farmId: json['farm_id'] ?? json['id'],
+      name: json['name'],
+      location: json['location'],
+      fruits: List<String>.from(json['fruits'] ?? []),
+      isOpen: json['is_open'] ?? true,
+      latitude: (json['latitude'] as num?)?.toDouble(),
+      longitude: (json['longitude'] as num?)?.toDouble(),
+      imageUrl: json['image_url'],
+      farmingType: json['farming_type'],
+      foundedYear: json['founded_year'],
+    );
+  }
+
+  void operator [](String other) {}
+}

@@ -1,0 +1,491 @@
+{
+  "appTitle": "Taabat",
+  "login": "Login",
+  "signUp": "Sign Up",
+  "welcomeBack": "Welcome back to Taabat",
+  "hello": "Hello",
+  "createAccount": "Create your Taabat account",
+  "home": "Home",
+
+  "loginTitle": "Login",
+  "loginSubtitle": "Welcome back to Taabat",
+
+  "email": "Email",
+  "emailAddress": "Email Address",
+  "emailHint": "name@email.com",
+  "enterEmail": "Please enter your email",
+  "enterYourEmail": "Enter your email",
+  "validEmail": "Please enter a valid email",
+  "emailAlreadyUsed": "Email is already used, try another email",
+
+  "failedSigningUp": "Failed to Sign Up",
+  "failedSigningIn": "Failed to Sign In",
+
+  "password": "Password",
+  "enterPassword": "Enter password",
+  "newPassword": "New Password",
+  "confirmPassword": "Confirm Password",
+  "passwordsNotMatch": "Passwords do not match",
+  "password8Chars": "Password must be at least 8 characters",
+  "forgotPassword": "Forgot Password?",
+  "reEnterPassword": "Re-enter password",
+
+  "forgotPasswordTitle": "Forgot Password",
+  "forgotPasswordSubtitle": "Recover your Taabat account",
+  "resetYourPassword": "Reset Your Password",
+  "sendResetLink": "Send Reset Link",
+  "backToLogin": "Back to Login",
+  "checkInboxReset": "Check your email inbox and open the reset link.",
+  "enterEmailToReceive": "Enter your email address to receive a password reset link.",
+
+  "resetPasswordTitle": "Reset Password",
+  "resetPasswordSubtitle": "Create a new secure password",
+  "setNewPassword": "Set New Password",
+  "enterConfirmPassword": "Enter and confirm your new password below.",
+  "updatePassword": "Update Password",
+
+  "passwordRequirements": "Password Requirements",
+  "atLeast8Chars": "At least 8 characters",
+  "uppercaseRequirement": "At least one uppercase letter",
+  "lowercaseRequirement": "At least one lowercase letter",
+  "numberRequirement": "At least one number",
+
+  "fullName": "Full Name",
+  "enterFullName": "Enter your full name",
+  "enterName": "Please enter your name",
+
+  "role": "Role",
+  "selectRole": "Select your role",
+  "selectRoleError": "Please select a role",
+  "farmer": "Farmer",
+  "shopper": "Shopper",
+
+  "shareLocation": "Share my GPS location to show nearby farms and services.",
+  "locationSaved": "Location saved",
+
+  "noAccount": "Don't have an account?",
+  "haveAccount": "Already have an account?",
+
+  "logout": "Log out",
+  "logoutConfirm": "Are you sure you want to log out?",
+
+  "profile": "Profile",
+  "personalData": "Personal Data",
+  "permissions": "Manage Permissions",
+  "saveChanges": "Save Changes",
+  "language": "Language",
+
+  "addFarm": "Add Farm",  
+  "farmAddedSuccess": "Farm added Successfully",
+  "editFarm": "Edit Farm",
+  "saveFarm": "Save Farm",
+  "farmName": "Farm Name",
+  "farmNameRequired": "Farm name is required",
+
+  "location": "Location description (City, Area, Street) *",
+  "locationRequired": "Location is required",
+  "locationRequiredDesc": "Enable location access to discover the farms.",
+  "openPermissions": "Open Permissions Settings",
+
+  "selectFruits": "Select Fruits",
+  "visibleToShoppers": "Visible to shoppers",
+  "disableArchiveFarm": "Disable to archive the farm",
+  "selectAtLeastOneFruit": "Please select at least one fruit",
+
+  "noFarmsYet": "No farms to manage yet",
+  "deleteFailed": "Delete failed",
+  "failedLoadingFarms": "Failed to load Farms",
+
+  "farmLocationGps": "Farm Location (GPS) *",
+  "getting": "Getting...",
+  "currentLocation": "Current Location",
+  "pickOnMap": "Pick on Map",
+  "noLocationSelected": "No location selected",
+  "farmGpsSet": "Farm GPS set",
+  "noGpsSelected": "No GPS selected yet",
+  "pleaseSetFarmGps": "Please set farm GPS (Current location or Pick on map)",
+  "couldNotGetLocation": "Could not get current location",
+
+  "shareMyGPSLocation": "Share my GPS location to show nearby farms and services.",
+  "locationPermissionDenied": "Location permission denied",
+  "pleaseEnableLocation": "Please enable location permission to continue",
+
+  "registrationFailed": "Registration failed:",
+  "gps": "GPS:",
+  "pickFarmLocation": "Pick Farm Location",
+
+  "retry": "Retry",
+  "unableLoadingWeather": "Unable to load weather right now.",
+
+  "basedOnYourLocation": "Based on your location",
+  "farmWeather": "Farm weather",
+
+  "sunny": "Sunny",
+  "clearSky": "Clear sky",
+  "partlyCloudy": "Partly cloudy",
+  "cloudy": "Cloudy",
+  "overcast": "Overcast",
+  "mist": "Mist",
+  "lightRainPossible": "Light rain possible",
+  "lightRain": "Light rain",
+  "moderateRain": "Moderate rain",
+  "heavyRain": "Heavy rain",
+  "thunderstorm": "Thunderstorm",
+  "sandstorm": "Sandstorm",
+
+  "uvIndex": "UV",
+  "moderate": "Moderate",
+  "humidity": "Humidity",
+  "rain": "Rain",
+  "wind": "Wind",
+
+  "open": "Open",
+  "closed": "Closed",
+  "selected": "Selected",
+  "error": "Error",
+  "na": "N/A",
+
+  "noFruitAdded": "No fruits added",
+  "manageFarm": "Manage Farm",
+  "manageFarmDesc": "Manage all your farms from here",
+  "viewHistory": "View Ripeness History",
+  "viewHistoryDesc": "View ripeness and reminderss history",
+  "sampleLocation": "Your City",
+
+  "cancel": "Cancel",
+  "confirm": "Confirm",
+  "chooseAvatar": "Choose Avatar",
+
+  "name": "Name",
+  "nameTooShort": "Name must be at least 3 characters",
+
+  "newPasswordOptional": "New Password (optional)",
+
+  "cameraAccess": "Camera Access",
+  "locationSharing": "Location Sharing",
+  "profileUpdatedSuccess": "Profile updated Successfully",
+
+  "exploreFarms": "Explore Farms",
+  "noFarmsAvailable": "No farms available yet",
+  "unnamedFarm": "Unnamed Farm",
+  "noLocation": "No location",
+
+  "classifyFruit": "Classify Fruit",
+  "classifyDescription": "Identify fruit type using AI & Camera",
+  "classifyFruitDesc": "Identify fruit type using AI-powered camera",
+  "viewAll": "View All",
+
+  "unknownFarm": "Unknown Farm",
+  "unknownLocation": "Unknown location",
+
+  "distance": "Distance",
+
+  "farmComparison": "Farm Comparison",
+  "compareBasedLocation": "Based on your location",
+  "compareFarmsDescription": "Compare farms based on selected factors",
+
+  "cropCount": "Crop Count",
+  "freshness": "Freshness",
+  "fruitAvailability": "Fruit Availability",
+  "selectedFarms": "Selected Farms",
+  "statisticsFilter": "Statistics Filter",
+
+  "apple": "Apple",
+  "banana": "Banana",
+  "orange": "Orange",
+  "kiwi": "Kiwi",
+  "grapes": "Grapes",
+  "strawberry": "Strawberry",
+  "lemon": "Lemon",
+  "majdoolDates": "Majdool Dates",
+  "asilDates": "Asil Dates",
+  "sukaryDates": "Sukary Dates",
+
+
+  "nutritionInformation": "Nutrition information · 100 g",
+  "calories": "Calories",
+  "energyDescription": "Approximate energy in 100 g of {fruit}.",
+  "dailyIntake": "{percent}% of a 2000 kcal daily intake",
+
+  "macronutrients": "Macronutrients",
+
+  "carbs": "Carbs",
+  "protein": "Protein",
+  "totalFat": "Total Fat",
+
+  "carbsDescription": "Main energy source",
+  "proteinDescription": "Supports muscles",
+  "fatDescription": "Overall fat amount",
+
+  "fiberSugar": "Fiber & Sugar",
+
+  "fiber": "Fiber",
+  "sugar": "Sugar",
+
+  "fiberDescription": "Helps digestion & satiety.",
+  "sugarDescription": "Natural sugar content.",
+
+  "micronutrients": "Micronutrients",
+
+  "water": "Water",
+  "calcium": "Calcium",
+  "iron": "Iron",
+
+  "nutritionDisclaimer": "* All values are approximate and based on a 100 g portion.",
+
+  "noNutritionData": "No nutrition data found for {fruit}",
+  "loadingError": "Error loading data",
+  "gram": "g",
+  "milligram": "mg",
+  "kilocalorie": "kcal",
+  "percent": "%",
+  "millimeter": "mm",
+  "kiloMeterPerHour": "km/h",
+  "kiloMeter": "km",
+  "kiloGram": "kg",
+
+
+  "noCameraFound": "No camera available on this device",
+  "errorAccessingCamera": "Error accessing camera:",
+  "errorWhileScanning": "Error while scanning",
+  "errorWhileUploading": "Error while uploading",
+  "fruitCondition":"Fruit Condition",
+  "fruitStructureIsStable": "Fruit structure is stable",
+  "unableDetectingFruitClearly": "Unable to detect fruit clearly, try again",
+  "seeDetailInformation": "See detailed Information",
+  "unknown": "Unknown",
+  "scan": "Scan",
+  "scanning": "Scanning...",
+  "placeFruitInsideFrame": "Place the fruit inside the frame.",
+  "upload": "Upload",
+  "cameraPermissionDenied": "Camera permission denied",
+
+
+  "farmStats": "Farm Statistics",
+  "farmStatsDesc": "Farm performance indicators",
+
+  "mapView": "View on map",
+  "backToFarm": "Back to Farm",
+  "openInMaps": "Open in Maps",
+  "reviews": "reviews",
+  "founded": "Founded",
+  "loadingMap": "Loading map...",
+  "cropTypes": "Crop Types",
+  "varietyCropsGrown": "Variety of crops grown",
+  "crop": "Crop",
+  "farmAge": "Farm Age",
+  "veryFresh": "Very Fresh",
+  "fresh": "Fresh",
+  "good": "Good",
+  "acceptable": "Acceptable",
+  "old": "Old",
+  "quantity": "Quantity",
+  "harvestDate": "Harvest Date",
+
+  "cropsQuantity": "Available Crops Quantity (kg)",
+  "highestQuantity": "Highest",
+  "available": "Available",
+
+  "availableCrops": "Available Crops",
+  "availableCropsDesc": "Details of fresh crops",
+
+
+
+
+  "noFarm": "No Farm",
+  "noFarmDesc": "No farm data found",
+
+  "availableCropsLabel": "Available Crops",
+  "annualProduction": "Annual Production",
+  "noCrops": "No crops available now",
+  "types": "Types",
+  "availableSaleNow": "Available for sale now",
+  "totalProduction": "Total production this season",
+  "year": "Year",
+  "fromFoundingUntilNow": "From founding until now",
+
+  "cropsDetails": "Crops Details",
+  "cropName": "Crop Name",
+  "editCrop": "Edit Crop",
+  "noData": "No Data",
+  "uploadImage": "Upload Image",
+  "enableFarmToAddDetails": "Enable farm visibility to add more details",
+  "enterDateManually": "Enter the date manually.",
+  "saveCrop": "Save Crop",
+  "cropSavedSuccess": "Crop saved successfully",
+  "cropNameRequired": "Crop name is required",
+  "quantityRequired": "Quantity is required",
+  "harvestDateRequired": "Harvest date is required",
+  "viewDetails": "View Details",
+  "organicFarming": "Organic farming",
+  "dripIrrigation": "Drip irrigation",
+  "naturalDrying": "Natural drying",
+  "officiallyApproved": "Officially approved",
+  "hormoneFree": "Hormone-free",
+  "cropTracking": "Crop tracking",
+  "continuousMonitoring": "Continuous monitoring",
+  "sustainableAgriculture": "Sustainable agriculture",
+  "setReminder": "Set a Reminder",
+  "reminders": "Reminders",
+  "saveReminder": "Save Reminder",
+  "selectDate": "Select reminder date",
+  "noReminders": "No reminders yet",
+  "selectedDate": "Selected",
+  "reminderSaved": "Reminder saved successfully",
+  "selectFarm": "Select a Farm",
+
+  "left": "away",
+  "hours": "h",
+  "days": "d",
+  "minutes": "m",
+
+  "note": "Note",
+  "clear": "Clear",
+  "close": "Close",
+
+  "sun": "Sun",
+  "mon": "Mon",
+  "tue": "Tue",
+  "wed": "Wed",
+  "thu": "Thu",
+  "fri": "Fri",
+  "sat": "Sat",
+
+  "muharram": "Muharram",
+  "safar": "Safar",
+  "rabiAlAwwal": "Rabi' Al-Awwal",
+  "jumadaAlAwwal": "Jumada Al-Awwal",
+  "jumadaAlAkhir": "Jumada Al-Akhir",
+  "rajab": "Rajab",
+  "shaban": "Sha'ban",
+  "ramadan": "Ramadan",
+  "shawwal": "Shawwal",
+  "dhuAlQidah": "Dhu Al-Qi'dah",
+  "dhuAlHijjah": "Dhu Al-Hijjah",
+  "rabiAlAkhir": "Rabi Al-Akhir",
+
+  "january": "January",
+  "february": "February",
+  "march": "March",
+  "april": "April",
+  "may": "May",
+  "june": "June",
+  "july": "July",
+  "august": "August",
+  "september": "September",
+  "october": "October",
+  "november": "November",
+  "december": "December",
+
+  "upcoming": "Upcoming",
+  "current": "Current",
+  "expired": "Expired",
+
+  "notifying": "Time to check your crop",
+  "selectTime": "Select a Time",
+  "view": "View",
+  "delete": "Delete",
+  "confirmToDelete": "Confirm to Delete",
+  "noNotes": "No notes available",
+  "imageRequired": "Image is required",
+  "addCrop": "Add Crop",
+  "fillCropData": "Please fill crop data",
+
+  "status": "Status",
+  "ripenessNotAvailable": "Ripeness not available",
+  "estimationNotAvailable": "Estimation not available",
+  "daysRemaining": "{days} days remaining",
+  "@daysRemaining": {
+    "placeholders": {
+      "days": {}
+    }
+  },
+  "noReminderNeeded": "No reminder needed. Fruit is already {status}.",
+  "@noReminderNeeded": {
+    "placeholders": {
+      "status": {}
+    }
+  },
+  "noReminderWithoutEstimation": "No reminder can be created without ripeness estimation.",
+  "reminderSetSuccess": "Reminder set successfully",
+  "reminderSetFailed": "Failed to set reminder",
+
+  "selectBloomDate": "Optional: select bloom/fruit set date",
+
+  "reminderMessageWithDays": "Reminder for {fruit}: {days} days remaining until ripeness.",
+  "@reminderMessageWithDays": {
+    "placeholders": {
+      "fruit": {},
+      "days": {}
+    }
+  },
+
+  "reminderMessageSimple": "Reminder for {fruit} ripeness follow-up.",
+  "@reminderMessageSimple": {
+    "placeholders": {
+      "fruit": {}
+    }
+  },
+
+  "bloomDateLabel": "Bloom/Fruit set date: {date}",
+  "@bloomDateLabel": {
+    "placeholders": {
+      "date": {}
+    }
+  },
+
+  "confidence": "Confidence: {value}%",
+  "@confidence": {
+    "placeholders": {
+      "value": {}
+    }
+  },
+
+  "ripenessReminders": "Ripeness Reminders",
+  "failedLoadReminders": "Failed to load reminders",
+  "noRemindersYet": "No reminders yet",
+  "ripenessReminder": "Ripeness Reminder",
+  "setReminder": "Set a Reminder",
+  "viewReminders": "View Reminders",
+  "fillReminderData": "Please fill the Reminder info",
+  "farmImage": "Farm Image",
+
+  "farmStatistics": "Farm Statistics",
+  "compareFarmsByCropTypes": "Compare farms by the number of available crop types.",
+  "compareFarmsByFreshness": "Compare farms by freshness score based on ripeness analysis.",
+  "selectFruitCompareQuantity": "Select a fruit to compare its quantity across farms.",
+  "compareFruitQuantity": "Compare farms by the quantity of {fruit}.",
+  "cropsLabel": "Crops",
+  "freshness": "Freshness",
+  "selectFruit": "Select fruit",
+  "pleaseSelectAtLeast2Farms": "Please select at least 2 farms to compare.",
+  "select2To5Farms": "Select 2 to 5 farms",
+  "compareUpTo5Farms": "You can compare up to 5 farms only",
+  "useNearest4": "Use nearest 4",
+  "defaultSelection": "Default",
+  "selectedCount": "{count}/5 selected",
+  "selectAtLeast2FarmsComparison": "Select at least 2 farms for comparison.",
+  "searchFarms": "Search farms...",
+  "sortByDistance": "Sort by distance",
+  "none": "None",
+  "nearestFirst": "Nearest first",
+  "farthestFirst": "Farthest first",
+  "filterByAvailableFruits": "Filter by available fruits",
+  "all": "All",
+  "noFarmsMatchFilters": "No farms match your filters",
+  "unknownFarmName": "Unknown Farm",
+
+  "cropsCount": "{count} crops",
+  "@cropsCount": {
+    "placeholders": {
+      "count": {}
+    }
+  },
+
+  "floweringDate": "Flowering Date",
+  "optional": "Optional",
+  "mandatory": "Mandatory",
+  "selectFarmRequired": "Please select a farm",
+  "floweringDateHint": "Select flowering date",
+  "floweringDateInfo": "Flowering date helps improve ripeness prediction accuracy."
+}
